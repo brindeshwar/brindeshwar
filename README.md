@@ -7,7 +7,7 @@
   <a href="https://www.credly.com/badges/26dfdd97-f2ac-464f-ae10-894d419fc047/public_url"><img alt="Claude Certified Developer" src="https://img.shields.io/badge/Claude_Certified-Developer-D97757?style=for-the-badge&logo=anthropic&logoColor=white"></a>
 </p>
 
-I take an AI idea from raw data to software people can use: the data, the model, the backend and the tests around it.
+I build AI across products and research, from multi-agent systems and search to ML studies and a published preprint.
 
 ### Projects
 
