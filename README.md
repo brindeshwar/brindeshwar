@@ -1,4 +1,4 @@
-<a href="https://www.linkedin.com/in/brindeshwar-sharma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg"><img src="assets/profile-light.svg" alt="Brindeshwar Sharma: Agents, Search and RAG, Applied ML, Research" width="100%"></picture></a>
+<a href="https://www.linkedin.com/in/brindeshwar-sharma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg"><img src="assets/profile-light.svg" alt="Brindeshwar Sharma: Agents, Backend, Applied ML, Research" width="100%"></picture></a>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/brindeshwar-sharma"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
